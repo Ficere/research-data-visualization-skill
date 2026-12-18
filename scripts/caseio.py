@@ -195,9 +195,10 @@ def resolve_contract(contract, canonical, overrides=None):
                     based_on[field] = "filename_hint"
                     break
             if cand is None:
-                # match by hint token
+                # match by hint token, but only to a canonical slot that fits the field
+                field_key = _match_key(field)
                 for cname, cpath in canonical.items():
-                    if cpath and cname in hint.lower():
+                    if cpath and cname in hint.lower() and (cname == field_key or cname in _norm_name(field)):
                         cand = cpath
                         based_on[field] = "hint_token"
                         break

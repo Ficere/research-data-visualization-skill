@@ -23,7 +23,7 @@
 Agent 在 `/input/case.json` + `/input/task.md` + 数据文件上按 `SKILL.md` 执行，产物写 `/app/output`，
 `result.json` 含 `case_id` 与全部 `output_contract` 字段。只依赖 Python 3 标准库。
 
-**文件清单**（45 个文本文件，约 350 KB，无二进制/符号链接）：
+**文件清单**（25 个文本文件，约 350 KB，无二进制/符号链接）：
 
 | 目录 | 内容 |
 |---|---|
